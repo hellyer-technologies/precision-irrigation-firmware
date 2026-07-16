@@ -4,6 +4,15 @@
     "HT-S3LCD-7B": {
       "releases": [
         {
+          "version": "0.2.6",
+          "min_hw_rev": 1,
+          "max_hw_rev": 0,
+          "url": "https://raw.githubusercontent.com/hellyer-technologies/precision-irrigation-firmware/master/bin/HT-S3LCD-7B-v0.2.6.bin",
+          "sha256": "73350756b14e0bf1eae929ba7278cb2a05bbf269a2c006020af53a62ca9b4b9d",
+          "size": 1928928,
+          "notes": "Testing the OTA function with the new download code part 2."
+        },
+        {
           "version": "0.2.4",
           "min_hw_rev": 1,
           "max_hw_rev": 0,
