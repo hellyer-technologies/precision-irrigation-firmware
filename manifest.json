@@ -4,6 +4,15 @@
     "HT-S3LCD-7B": {
       "releases": [
         {
+          "version": "0.3.0",
+          "min_hw_rev": 1,
+          "max_hw_rev": 0,
+          "url": "https://raw.githubusercontent.com/hellyer-technologies/precision-irrigation-firmware/master/bin/HT-S3LCD-7B-v0.3.0.bin",
+          "sha256": "d5287f85453f13c2719b41f26d6facda3039ee7fd43011336c78bc3dcdca2402",
+          "size": 1932704,
+          "notes": "Zone names: give each zone a name describing what it waters. Names are optional, unique across zones, and always shown alongside the zone number. Settings screen: aligned card titles, uniform card heights, and the standby card reordered to switch, days, hours."
+        },
+        {
           "version": "0.2.6",
           "min_hw_rev": 1,
           "max_hw_rev": 0,
