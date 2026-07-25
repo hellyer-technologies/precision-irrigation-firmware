@@ -4,6 +4,15 @@
     "HT-S3LCD-7B": {
       "releases": [
         {
+          "version": "0.3.1",
+          "min_hw_rev": 1,
+          "max_hw_rev": 0,
+          "url": "https://raw.githubusercontent.com/hellyer-technologies/precision-irrigation-firmware/master/bin/HT-S3LCD-7B-v0.3.1.bin",
+          "sha256": "a114c17acb9e55ccec187c7de13aa123bfde51e201037340b120376c2da55651",
+          "size": 1953376,
+          "notes": "Weather adjustment status now has its own card on the Home screen."
+        },
+        {
           "version": "0.3.0",
           "min_hw_rev": 1,
           "max_hw_rev": 0,
