@@ -76,6 +76,19 @@
           "notes": "Adds over-the-air firmware updates."
         }
       ]
+    },
+    "HT-P4LCD-7B": {
+      "releases": [
+        {
+          "version": "0.1.0",
+          "min_hw_rev": 1,
+          "max_hw_rev": 0,
+          "url": "https://raw.githubusercontent.com/hellyer-technologies/precision-irrigation-firmware/master/bin/HT-P4LCD-7B-v0.1.0.bin",
+          "sha256": "1ff2ea72510f840a6e46e884278e97b841ca618d59948ea35e595fcde7826a8a",
+          "size": 2236768,
+          "notes": "First release for the Precision 16 controller."
+        }
+      ]
     }
   }
 }
