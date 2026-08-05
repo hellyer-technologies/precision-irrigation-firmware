@@ -84,9 +84,9 @@
           "min_hw_rev": 1,
           "max_hw_rev": 0,
           "url": "https://raw.githubusercontent.com/hellyer-technologies/precision-irrigation-firmware/master/bin/HT-P4LCD-7B-v0.1.0.bin",
-          "sha256": "1ff2ea72510f840a6e46e884278e97b841ca618d59948ea35e595fcde7826a8a",
-          "size": 2236768,
-          "notes": "First release for the Precision 16 controller."
+          "sha256": "d7e20687f642ffa0465377fea6cc456970c7faf055d52313940a70909263cbc0",
+          "size": 2250704,
+          "notes": "Schedules get an on/off switch on each card. Home now says when rain has put the next run on hold. More reliable Wi-Fi recovery."
         }
       ]
     }
